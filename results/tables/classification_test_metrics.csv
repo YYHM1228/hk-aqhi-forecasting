@@ -1,0 +1,2 @@
+model,feature_set,selection_rule,observations,positive_rate,auroc,auprc,precision,recall,f1,true_negative,false_positive,false_negative,true_positive,threshold
+HistGradientBoostingClassifier,spatial,Highest validation AUPRC; F1 used as tie-breaker,234815,0.013602197474607669,0.8017197717547222,0.11760169662800772,0.13104325699745548,0.2579837194740138,0.17380299514870282,226157,5464,2370,824,0.727208833397089
